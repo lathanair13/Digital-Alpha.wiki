@@ -2,8 +2,10 @@ Welcome to the Digital-Alpha wiki!
 
 ### Here are the topics for April 6 
 
-_a) Cloud , Docker, Virtual Machines_
+a) Cloud , Docker, Virtual Machines
 
-_b) Basic Statistics (*Probability is not included)_
+b) Basic Statistics (*Probability is not included)
 
-_c) Basic Python programming [lists, strings, dictionary, functions etc)_
+c) Data Structures)
+
+d) Basic Python programming [lists, strings, dictionary, functions etc)_
