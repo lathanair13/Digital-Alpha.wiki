@@ -1,9 +1,10 @@
 Welcome to the Digital-Alpha wiki!
 
+### 5 April Training Data
+Training data sets will be stored in repo Training-Data
 
 
-
-### # Materials
+### # 4 APril Materials
 
 github does not allow uploading the PPTs. I have uploaded them in box.com. Please send me your email ids to get you access. (premalathanair@gmail.com)
 
